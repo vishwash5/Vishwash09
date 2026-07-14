@@ -1,0 +1,214 @@
+/* =======================================================
+   PERFECT RESPONSIVE DESIGN (Media Queries)
+======================================================= */
+
+/* --- For Large Laptops & Small Desktops --- */
+@media (max-width: 1200px) {
+  section {
+    padding: 100px 5%;
+  }
+  .home {
+    padding: 120px 5% 80px;
+    gap: 40px;
+  }
+  .home-content h1 {
+    font-size: 3.5rem;
+  }
+  .img-box {
+    width: 350px;
+    height: 350px;
+  }
+  .about-container {
+    gap: 30px;
+  }
+}
+
+/* --- For Tablets (iPad) --- */
+@media (max-width: 991px) {
+  .home {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding-top: 130px;
+    padding-bottom: 60px;
+    gap: 30px;
+  }
+  .home-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .home-content p {
+    text-align: center;
+    margin: 15px auto;
+  }
+  .home-content h1 {
+    font-size: 3.2rem;
+  }
+  .social-icons {
+    justify-content: center;
+  }
+  .img-box {
+    width: 320px;
+    height: 320px;
+    margin-bottom: 20px;
+  }
+
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+  .about-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .about-text p {
+    text-align: center;
+  }
+
+  section {
+    padding: 80px 5%;
+  }
+  .heading {
+    font-size: 3rem;
+    margin-bottom: 3rem;
+  }
+}
+
+/* --- For Mobile Phones (Perfect Mobile Menu Setup) --- */
+@media (max-width: 768px) {
+  /* Show Hamburger Icon */
+  #menu-icon {
+    display: block;
+    font-size: 2.2rem;
+    color: #8b5cf6;
+    cursor: pointer;
+  }
+
+  /* Hide normal navbar and convert to dropdown */
+  .navbar {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: rgba(15, 23, 42, 0.98);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+    /* Animation settings */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease-in-out;
+    max-height: 0;
+    overflow: hidden;
+  }
+
+  /* Active class when menu opens */
+  .navbar.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    max-height: 500px; /* Expands to show content */
+    padding: 20px 0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  }
+
+  .navbar a {
+    margin: 15px 0;
+    display: inline-block;
+    font-size: 1.2rem;
+    margin-left: 0;
+  }
+
+  /* Sections Mobile Adjustments */
+  .home-content h1 {
+    font-size: 2.5rem;
+  }
+  .home-content h3 {
+    font-size: 1.6rem;
+  }
+  .heading {
+    font-size: 2.5rem;
+  }
+
+  /* Contact Form */
+  #contact form {
+    padding: 30px 20px;
+  }
+  #contact form .input-box {
+    flex-direction: column;
+    gap: 15px;
+  }
+  #contact form .input-box input {
+    width: 100%;
+  }
+
+  /* Admin Dashboard Mobile */
+  .admin-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  .admin-heading {
+    font-size: 2.2rem;
+  }
+
+  /* Lightbox Mobile Adjustments */
+  .lightbox-img {
+    max-width: 95%;
+    max-height: 60%;
+  }
+  .prev-btn,
+  .next-btn {
+    font-size: 1.5rem;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 50%;
+  }
+  .prev-btn {
+    left: 5px;
+  }
+  .next-btn {
+    right: 5px;
+  }
+  .close-btn {
+    right: 15px;
+    top: 15px;
+    font-size: 2rem;
+  }
+}
+
+/* --- For Very Small Phones --- */
+@media (max-width: 480px) {
+  .home {
+    padding-top: 110px;
+  }
+  .home-content h1 {
+    font-size: 2.2rem;
+  }
+  .img-box {
+    width: 250px;
+    height: 250px;
+  }
+  .certificate-box {
+    padding: 15px;
+  }
+  .btn {
+    padding: 12px 30px;
+    font-size: 1rem;
+  }
+  .heading {
+    font-size: 2.2rem;
+  }
+  .admin-heading {
+    font-size: 1.8rem;
+  }
+}
