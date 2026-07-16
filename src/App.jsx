@@ -1,16 +1,16 @@
 import React, { useState, useEffect } from "react";
 import AOS from "aos";
 import "aos/dist/aos.css";
-import "./App.css"; // બધી જ સ્ટાઈલ અને મીડિયા કવેરી આમાં જ છે હવે
+import "./App.css";
+import "./media.css"
 
-// --- Images Import ---
 import profileImg from "./assets/Vishwash.jpeg";
 import certImg from "./assets/Certificate.jpeg";
 
 import img1 from "./assets/Post/Image1.jpeg";
 import img2 from "./assets/Post/Image2.jpeg";
 import img3 from "./assets/Post/Image3.jpeg";
-import img4 from "./assets/Post/Image4.png";
+import img4 from "./assets/Post/image4.png";
 import img5 from "./assets/Post/Image5.jpeg";
 import img6 from "./assets/Post/Image6.jpeg";
 import img7 from "./assets/Post/Image7.jpg";
@@ -40,7 +40,7 @@ const App = () => {
     AOS.init({
       duration: 1000,
       once: false,
-      offset: 50, // Mobile માટે offset થોડો ઓછો કર્યો છે
+      offset: 50,
       easing: "ease-in-out",
     });
     window.addEventListener("load", AOS.refresh);
@@ -65,13 +65,78 @@ const App = () => {
     img15,
   ];
 
-  const blogs = Array.from({ length: 10 }, (_, i) => ({
-    id: i + 1,
-    title: `Digital Marketing Strategy ${i + 1}`,
-    description:
-      "Learn the best strategies to grow your online business, optimize SEO, and leverage AI in your marketing campaigns.",
-    link: "#",
-  }));
+  const blogs = [
+    {
+      id: 1,
+      title: "Full Stack Developer Live Projects",
+      description:
+        "Choosing a career today is not as simple as it used to be. Students often look for skills that offer long-term opportunities, practical knowledge, and good career growth. One field that continues to attract attention is full stack development. As businesses increasingly depend on websites and web applications, the need for skilled developers is growing faster than ever.",
+      link: "https://yourman12.blogspot.com/2026/05/full-stack-developer-live-projects.html",
+    },
+    {
+      id: 2,
+      title: "A Complete Guide for Creative Minds",
+      description:
+        "Graphic design is the art of communicating ideas through visual elements. It combines creativity with strategy to create designs that inform, inspire, and influence people. A graphic designer uses images, colors, fonts, shapes, icons, and layouts to create visuals that deliver a message in an engaging way.",
+      link: "https://yourman12.blogspot.com/2026/07/a-complete-guide-for-creative-minds.html",
+    },
+    {
+      id: 3,
+      title: "Digital Marketing Course",
+      description:
+        "Nowadays almost every business is going online. If you look around, even small shops in Jamnagar are trying to get customers through Instagram, Google, and WhatsApp marketing. This is why digital marketing has slowly become a very popular career choice for students and freshers.",
+      link: "https://yourman12.blogspot.com/2026/05/digital-marketing-course.html",
+    },
+    {
+      id: 4,
+      title: "Best Python with Odoo",
+      description:
+        "If you are from Jamnagar and thinking about entering the IT field, Python with Odoo is one of those courses that can actually help you start from zero and move towards a job-oriented skill set. These days many companies are using Odoo ERP to manage their daily business work like sales, billing, accounts, inventory, HR and everything in one system. Python is the base language used in Odoo, so learning both together makes a lot of sense.",
+      link: "https://yourman12.blogspot.com/2026/05/best-python-with-odoo.html",
+    },
+    {
+      id: 5,
+      title: "Best UI/UX Design",
+      description:
+        "If you Have Ever Used Mobile App and Thought “This Feel  Easy to Use,”  Visited a Website That Looked Clean and Attractive, You Have Already Experienced Good UI/UX Designs. Behind Every Smooth Digital Experience There is a Designer who Understand How People Think and Interact with Technology.",
+      link: "https://yourman12.blogspot.com/2026/05/best-uiux-design.html",
+    },
+    {
+      id: 6,
+      title: "Best Institute for UI/UX Training",
+      description:
+        "If you are planning to build a career in web and app design, learning UI/UX design is one of the smartest choices today. Every website and mobile app you use is designed by UI/UX professionals. Because of this high demand, many students in Jamnagar are now looking for the best UI/UX training institutes to start their journey in the IT and design field.",
+      link: "https://yourman12.blogspot.com/2026/05/best-institute-for-uiux-training.html",
+    },
+    {
+      id: 7,
+      title: "Laravel Training Institute in Beginner.",
+      description:
+        "If You are Planning To Start Like Careers  web Development, Learning Laravel is One of The Best Decisions you Can Makes. Laravel is  Powerful PHP Framework Used to Build Modern, Secure, and Dynamic Web Application. In Jamnagar Many Training Institute Offer Be MDIDM Infoway ginner-Friendly Laravel Courses that Help Student Step Into the IT Industry With Confidence.",
+      link: "https://yourman12.blogspot.com/2026/05/laravel-training-institute-in-beginner.html",
+    },
+    {
+      id: 8,
+      title: "Joining a Web Design Institute",
+      description:
+        "Choosing a career path can feel confusing, especially when there are so many options available today. But one field that continues to grow every year is web design. As businesses move online, the need for attractive and user-friendly websites is increasing rapidly. From local shops to large companies, everyone wants a professional online presence.",
+      link: "https://yourman12.blogspot.com/2026/05/joining-web-design-institute.html",
+    },
+    {
+      id: 9,
+      title: "Social Media Marketing Training",
+      description:
+        "In Today’s Digital world, Social Media is No Longer Just a Platform For Sharing Photo and Update. It Has Become one of The Most Powerful Tools For Businesses to Connect With Customers Build Brand Awareness and Increase Sales. From Every Business Now Depends on Platforms Like Instagram, Facebook, LinkedIn, and YouTube to Grow online. This Growing Demands Has Created Exciting Career Opportunities, Making Social Media Marketing (SMM) one of the Most Valuable Skills to Learn.",
+      link: "https://yourman12.blogspot.com/2026/05/social-media-marketing-training.html",
+    },
+    {
+      id: 10,
+      title: "Web Design Course in Jamnagar",
+      description:
+        "The Digital World is Growing Rapidly, and Businesses Today Need Attractive Because of This Increasing Demand, web Design has Become One of The Most Popular Skills For Students and Beginners Who Want to Enter The Technology Industry, If you are Planning to Learn a Creative and Career-Focused Skill, Joining a Web Design Course in Jamnagar Can Be an Excellent Starting Point.",
+      link: "https://yourman12.blogspot.com/2026/05/web-design-course-in-jamnagar.html",
+    },
+  ];
 
   const openLightbox = (index) => {
     setCurrentImageIndex(index);
@@ -131,13 +196,11 @@ const App = () => {
 
   return (
     <div className="main-wrapper">
-      {/* Header */}
       <header className="header">
         <div className="logo">
           Vishwash<span>.</span>
         </div>
 
-        {/* ગેરંટીડ SVG મેનુ આઈકોન (આ ક્યારેય ફેલ નહિ થાય) */}
         <div
           className="menu-icon-btn"
           onClick={() => setIsMenuOpen(!isMenuOpen)}
@@ -180,7 +243,6 @@ const App = () => {
         </nav>
       </header>
 
-      {/* Home Section */}
       <section className="home" id="home">
         <div className="home-content" data-aos="fade-right">
           <h3>Hello, I'm</h3>
@@ -248,7 +310,6 @@ const App = () => {
         </div>
       </section>
 
-      {/* About Section */}
       <section id="about" className="about-section">
         <h2 className="heading" data-aos="fade-down">
           About <span>Me</span>
@@ -277,7 +338,6 @@ const App = () => {
         </div>
       </section>
 
-      {/* Services Section */}
       <section id="services">
         <h2 className="heading" data-aos="fade-down">
           My <span>Expertise</span>
@@ -310,7 +370,6 @@ const App = () => {
         </div>
       </section>
 
-      {/* Portfolio Section */}
       <section id="portfolio">
         <h2 className="heading" data-aos="fade-down">
           My <span>Portfolio</span>
@@ -333,7 +392,6 @@ const App = () => {
         </div>
       </section>
 
-      {/* Lightbox */}
       {lightboxOpen && (
         <div className="lightbox-overlay" onClick={closeLightbox}>
           <button className="close-btn" onClick={closeLightbox}>
@@ -353,7 +411,6 @@ const App = () => {
         </div>
       )}
 
-      {/* Blogs Section */}
       <section id="blogs">
         <h2 className="heading" data-aos="fade-down">
           My <span>Blogs</span>
@@ -365,7 +422,12 @@ const App = () => {
               <div className="blog-content">
                 <h3>{blog.title}</h3>
                 <p>{blog.description}</p>
-                <a href={blog.link} className="blog-btn">
+                <a
+                  href={blog.link}
+                  className="blog-btn"
+                  target="_blank"
+                  rel="noreferrer"
+                >
                   Read More
                 </a>
               </div>
@@ -374,7 +436,6 @@ const App = () => {
         </div>
       </section>
 
-      {/* Contact Section */}
       <section id="contact">
         <h2 className="heading" data-aos="fade-down">
           Contact <span>Me</span>

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import "./App.css";
-// import "./media.css";
+import "./media.css";
 
 const Admin = () => {
   const [messages, setMessages] = useState([]);
